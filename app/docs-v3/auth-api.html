@@ -4,7 +4,7 @@
 	want to allow their employees to log into Trakstar Learn using their internal login (usually called <b>Single Sign On</b>, or
 	<b>Federated login</b>).<br/><br/>
 	Each dashboard, course, and catalog login URL is single-use and expires.
-	Request a new URL if the original has already been used or has expired.<br/><br/>
+	Use the URL as returned. Request a new URL if the original has already been used or has expired.<br/><br/>
   <b>Note:</b> This endpoint is useful to check if a user exists by email address or username.
 </p>
 <div class="bs-docs-example bs-docs-parameters-tag">
@@ -80,7 +80,7 @@ Response: 200
   userEmail: "joe.black@yourorganization.com",
   userFirstName: "Joe",
   userLastName: "Black",
-  dashboardUrl: "https://yourorg.mindflash.com/connect?d=AcAVGBh34343SD"
+  dashboardUrl: "https://yourorg.learn.trakstar.com/connect?d=ExampleDashboardCode_05-0000000000000000000"
 }</pre>
 			</div>
 		</div>
@@ -107,7 +107,7 @@ Response: 200
   userEmail: "joe.black@yourorganization.com",
   userFirstName: "Joe",
   userLastName: "Black",
-  dashboardUrl: "https://yourorg.mindflash.com/connect?d=AcAVGBh34343SD"
+  dashboardUrl: "https://yourorg.learn.trakstar.com/connect?d=ExampleDashboardCode_06-0000000000000000000"
 }</pre>
 			</div>
 		</div>
@@ -134,17 +134,17 @@ Response: 200
   userEmail: "joe.black@yourorganization.com",
   userFirstName: "Joe",
   userLastName: "Black",
-  dashboardUrl: "https://yourorg.mindflash.com/connect?d=AcAVGBh34343SD",
+  dashboardUrl: "https://yourorg.learn.trakstar.com/connect?d=ExampleDashboardCode_07-0000000000000000000",
   courses: [
     {
       id: 123,
       name: "How To Screw In A Lightbulb",
-      url: "https://yourorg.mindflash.com/connect?d=rSZ0jtvJykTqm0keTL"
+      url: "https://yourorg.learn.trakstar.com/connect?d=ExampleCourseCode_04-0000000000000000000000"
     },
     {
       id: 567,
       name: "How To Change A Tire",
-      url: "https://yourorg.mindflash.com/connect?d=rSZ0jtvJykTqmAdsdA"
+      url: "https://yourorg.learn.trakstar.com/connect?d=ExampleCourseCode_05-0000000000000000000000"
     }
   ]
 }</pre>
@@ -197,12 +197,12 @@ Response: 200
   userEmail: "joe.black@yourorganization.com",
   userFirstName: "Joe",
   userLastName: "Black",
-  dashboardUrl: "https://yourorg.mindflash.com/connect?d=AcAVGBh34343SD",
+  dashboardUrl: "https://yourorg.learn.trakstar.com/connect?d=ExampleDashboardCode_08-0000000000000000000",
   courses: [
     {
       id: 123,
       name: "How To Screw In A Lightbulb",
-      url: "https://yourorg.mindflash.com/connect?d=rSZ0jtvJykTqm0keTL"
+      url: "https://yourorg.learn.trakstar.com/connect?d=ExampleCourseCode_06-0000000000000000000000"
     },
     {
       id: 999,
@@ -235,12 +235,12 @@ Response: 200
   userEmail: "joe.black@yourorganization.com",
   userFirstName: "Joe",
   userLastName: "Black",
-  dashboardUrl: "https://yourorg.mindflash.com/connect?d=AcAVGBh34343SD",
+  dashboardUrl: "https://yourorg.learn.trakstar.com/connect?d=ExampleDashboardCode_09-0000000000000000000",
   catalogs: [
     {
       id: 123,
       name: "How to Hang a Door",
-      url: "https://yourorg.mindflash.com/connect?d=B4dawfjkCVCFct"
+      url: "https://yourorg.learn.trakstar.com/connect?d=ExampleCatalogCode_01-000000000000000000000"
     },
     {
       id: 789,
