@@ -43,28 +43,30 @@ A sample request header should look like this:
 
 Single-Sign On
 --------------
-Mindflash offers a useful mechanism that allows clients to log their own trainers and trainees in to the Mindflash
-application by simply requesting a session directly. This allows users to log into Mindflash using their own list of
-users and credentials on their own internal network. Here is a sample workflow:
+The Authorize User endpoint lets organizations sign trainers and trainees in to Trakstar Learn using their
+intranet login. This example shows the workflow.
 
 ![SSO Simple Example](api-sso-simple.png?raw=true)
-<b>1.</b> User logs in to private intranet website.
-<b>2.</b> After authenticating user on private network, webserver makes request to Mindflash API to get Mindflash session ID
-and URL for user to login to the Mindflash application. The request and response look something like this:
 
-	GET https://api.mindflash.com/api/v2/auth?id=9999
+1. The user signs in to the private intranet.
+2. The intranet server calls Authorize User to get a sign-in URL.
 
-	Response: 200
-	{
-	  userId: 9999,
-	  userDisplayName: "Joe Black",
-	  userEmail: "joe.black@yourorganization.com",
-	  dashboardUrl: "http://yourorg.mindflash.com/CreateCookie.aspx?sessionID2=AcAVGBh34343SD"
-	}
+   ```text
+   GET https://api.mindflash.com/api/v2/auth?id=9999
 
-<b>3.</b> Webserver serves page to intranet user which contains a the link returned by the Mindflash API.
-<b>4.</b> Intranet user clicks link, which directs browser to the Mindflash application. The Mindflash session is attached
-to the URL, so user is automatically authenticated and logged into the Mindflash application.
+   Response: 200
+   {
+     userId: 9999,
+     userDisplayName: "Joe Black",
+     userEmail: "joe.black@yourorganization.com",
+     dashboardUrl: "https://yourorg.learn.trakstar.com/connect?d=ExampleDashboardCode_10-0000000000000000000"
+   }
+   ```
+
+3. The intranet server gives the user the returned URL as-is.
+4. The user opens the URL in their browser. Trakstar Learn redeems the code and starts a browser session.
+
+Each sign-in URL is single-use and expires. Call Authorize User again if the URL has been used or has expired.
 
 Request Limits
 --------------

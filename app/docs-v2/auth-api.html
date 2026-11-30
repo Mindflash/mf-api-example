@@ -3,6 +3,8 @@
 	into the Mindflash application. One typical use of this is when an organization has an intranet of their own that would
 	want to allow their employees to log into Mindflash using their internal login (usually called <b>Single Sign On</b>, or
 	<b>Federated login</b>).<br/><br/>
+	Each dashboard and course login URL is single-use and expires.
+	Use the URL as returned. Request a new URL if the original has already been used or has expired.<br/><br/>
   <b>Note:</b> This endpoint is useful to check if a user exists by email address or username.
 </p>
 <div class="bs-docs-example bs-docs-parameters-tag">
@@ -69,7 +71,7 @@ Response: 200
   userId: 9999,
   userDisplayName: "Joe Black",
   userEmail: "joe.black@yourorganization.com",
-  dashboardUrl: "http://yourorg.mindflash.com/CreateCookie.aspx?sessionID2=AcAVGBh34343SD"
+  dashboardUrl: "https://yourorg.learn.trakstar.com/connect?d=ExampleDashboardCode_01-0000000000000000000"
 }</pre>
 			</div>
 		</div>
@@ -94,7 +96,7 @@ Response: 200
   userId: 9999,
   userDisplayName: "Joe Black",
   userEmail: "joe.black@yourorganization.com",
-  dashboardUrl: "http://yourorg.mindflash.com/CreateCookie.aspx?sessionID2=AcAVGBh34343SD"
+  dashboardUrl: "https://yourorg.learn.trakstar.com/connect?d=ExampleDashboardCode_02-0000000000000000000"
 }</pre>
 			</div>
 		</div>
@@ -119,17 +121,17 @@ Response: 200
   userId: 9999,
   userDisplayName: "Joe Black",
   userEmail: "joe.black@yourorganization.com",
-  dashboardUrl: "http://yourorg.mindflash.com/CreateCookie.aspx?sessionID2=AcAVGBh34343SD"
+  dashboardUrl: "https://yourorg.learn.trakstar.com/connect?d=ExampleDashboardCode_03-0000000000000000000",
   courses: [
     {
       id: 123,
       name: "How To Screw In A Lightbulb",
-      url: "http://yourorg.mindflash.com/CreateCookie.aspx?sessionID2=rSZ0jtvJykTqm0keTL"
+      url: "https://yourorg.learn.trakstar.com/connect?d=ExampleCourseCode_01-0000000000000000000000"
     },
     {
       id: 567,
       name: "How To Change A Tire",
-      url: "http://yourorg.mindflash.com/CreateCookie.aspx?sessionID2=rSZ0jtvJykTqmAdsdA"
+      url: "https://yourorg.learn.trakstar.com/connect?d=ExampleCourseCode_02-0000000000000000000000"
     }
   ]
 }</pre>
@@ -180,12 +182,12 @@ Response: 200
   userId: 9999,
   userDisplayName: "Joe Black",
   userEmail: "joe.black@yourorganization.com",
-  dashboardUrl: "http://yourorg.mindflash.com/CreateCookie.aspx?sessionID2=AcAVGBh34343SD"
+  dashboardUrl: "https://yourorg.learn.trakstar.com/connect?d=ExampleDashboardCode_04-0000000000000000000",
   courses: [
     {
       id: 123,
       name: "How To Screw In A Lightbulb",
-      url: "http://yourorg.mindflash.com/CreateCookie.aspx?sessionID2=rSZ0jtvJykTqm0keTL"
+      url: "https://yourorg.learn.trakstar.com/connect?d=ExampleCourseCode_03-0000000000000000000000"
     },
     {
       id: 999,
